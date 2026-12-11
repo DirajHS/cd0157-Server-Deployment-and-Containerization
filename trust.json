@@ -4,7 +4,7 @@
         {
             "Effect": "Allow",
             "Principal": {
-                "AWS": "arn:aws:iam::<ACCOUNT_ID>:root"
+                "AWS": "arn:aws:iam::190429376095:root"
             },
             "Action": "sts:AssumeRole"
         }
