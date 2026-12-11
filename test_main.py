@@ -38,6 +38,7 @@ def _make_token(secret=SECRET, expires_in=datetime.timedelta(hours=1)):
 
 
 def test_health(client):
+    assert False
     response = client.get('/')
     assert response.status_code == 200
     assert response.json == 'Healthy'
